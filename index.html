@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Naomi ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Poppins',sans-serif;
+  background:#fff0f6;
+  overflow:hidden;
+}
+
+/* SECTIONS */
+.section{
+  position:absolute;
+  inset:0;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:25px;
+}
+.section.active{
+  display:flex;
+  animation:fade .8s ease;
+}
+
+/* BACKGROUNDS */
+.bg1{background:linear-gradient(135deg,#ffd6e8,#fff)}
+.bg2{background:linear-gradient(135deg,#e0f7ff,#fff)}
+.bg3{background:linear-gradient(135deg,#fff3d6,#fff)}
+.bg4{background:linear-gradient(135deg,#e9dcff,#fff)}
+.bg5{background:linear-gradient(135deg,#ffe5e5,#fff)}
+.bg6{background:linear-gradient(135deg,#e0ffe5,#fff)}
+.bg7{background:linear-gradient(135deg,#ffd6f0,#fff)}
+.bg8{background:linear-gradient(135deg,#fff,#ffd6e8)}
+
+/* CARD */
+.card{
+  background:white;
+  padding:30px;
+  border-radius:28px;
+  max-width:820px;
+  width:100%;
+  text-align:center;
+  box-shadow:0 25px 60px rgba(0,0,0,.12);
+  animation:float 4s ease-in-out infinite;
+}
+
+h1{
+  font-family:'Pacifico',cursive;
+  font-size:2.6em;
+  color:#ff4d6d;
+  margin-bottom:12px;
+}
+p{
+  font-size:1.05em;
+  line-height:1.7;
+  margin:12px 0;
+}
+
+img{
+  max-width:280px;
+  border-radius:22px;
+  margin:18px 0;
+}
+
+/* BUTTONS */
+button{
+  padding:14px 28px;
+  border:none;
+  border-radius:30px;
+  background:#ff4d6d;
+  color:white;
+  font-size:1em;
+  margin:12px;
+  cursor:pointer;
+  transition:.3s;
+}
+button:hover{transform:scale(1.08)}
+
+/* FLOATING EMOJIS */
+.emoji{
+  position:absolute;
+  font-size:22px;
+  opacity:.7;
+  animation:rise linear infinite;
+}
+
+/* POLISHED END PHOTO */
+.fade-in-photo{
+  animation:softFade 2s ease forwards;
+  opacity:0;
+}
+.caption{
+  font-size:.95em;
+  margin-top:12px;
+  color:#666;
+  font-style:italic;
+}
+
+@keyframes rise{
+  from{transform:translateY(110vh)}
+  to{transform:translateY(-120vh)}
+}
+@keyframes fade{
+  from{opacity:0;transform:scale(.95)}
+  to{opacity:1;transform:scale(1)}
+}
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-10px)}
+}
+@keyframes softFade{
+  from{opacity:0;transform:translateY(15px) scale(.97)}
+  to{opacity:1;transform:translateY(0) scale(1)}
+}
+</style>
+</head>
+
+<body>
+
+<script>
+const emojis=["❤️","✨","💖","🥰","🌸","🍟"];
+setInterval(()=>{
+  const e=document.createElement("div");
+  e.className="emoji";
+  e.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+  e.style.left=Math.random()*100+"vw";
+  e.style.animationDuration=5+Math.random()*6+"s";
+  document.body.appendChild(e);
+  setTimeout(()=>e.remove(),9000);
+},400);
+</script>
+
+<!-- PAGE 1 -->
+<div class="section bg1 active">
+  <div class="card">
+    <h1>Hey Naomi ❤️</h1>
+    <p>
+      This is something I made just for you.  
+      No rush. No pressure.  
+      Just… read it slowly.
+    </p>
+    <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif">
+    <button onclick="next()">Okay →</button>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="section bg2">
+  <div class="card">
+    <h1>A small confession</h1>
+    <p>
+      Somewhere between the laughs, the late replies,
+      and the random moments…
+      you became very important to me.
+    </p>
+    <p>
+      I tried to act normal about it.  
+      I failed. Completely.
+    </p>
+    <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif">
+    <button onclick="next()">Go on →</button>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="section bg3">
+  <div class="card">
+    <h1>Us 📸</h1>
+    <p>
+      The jokes only we find funny.  
+      The conversations that felt easy.  
+      The moments that stayed.
+    </p>
+    <p><i>(If anyone else saw this, they wouldn’t get it 😌)</i></p>
+    <img src="https://media.giphy.com/media/xTiTnMhJTwNHChdTZS/giphy.gif">
+    <button onclick="next()">Next →</button>
+  </div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="section bg4">
+  <div class="card">
+    <h1>Even from far away 🌍</h1>
+    <p>
+      Distance never really mattered.  
+      Somehow you still felt close.
+    </p>
+    <p>
+      Same care. Same comfort. Same feeling.
+    </p>
+    <img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif">
+    <button onclick="next()">Still here →</button>
+  </div>
+</div>
+
+<!-- PAGE 5 -->
+<div class="section bg5">
+  <div class="card">
+    <h1>A future plan 🍔🍟</h1>
+    <p>
+      One day soon —  
+      no screens, no miles.
+    </p>
+    <p>
+      Just you and me,
+      sharing fries,
+      arguing about whose turn it was to order.
+    </p>
+    <img src="https://media.giphy.com/media/l4pTfx2qLszoacZRS/giphy.gif">
+    <button onclick="next()">Almost…</button>
+  </div>
+</div>
+
+<!-- PAGE 6 -->
+<div class="section bg6">
+  <div class="card">
+    <h1>This part matters 💌</h1>
+    <p>
+      You mean a lot to me.  
+      In a real way.  
+      Not a joke way.
+    </p>
+    <p>
+      You make things lighter.  
+      You make days better.
+    </p>
+    <button onclick="next()">One last thing →</button>
+  </div>
+</div>
+
+<!-- PAGE 7 -->
+<div class="section bg7">
+  <div class="card">
+    <h1>Naomi…</h1>
+    <p>Will you be my Valentine? 💖</p>
+    <button onclick="yes()">Yes ❤️</button>
+    <button id="noBtn">No 😌</button>
+  </div>
+</div>
+
+<!-- PAGE 8 FINAL -->
+<div class="section bg8">
+  <div class="card">
+    <h1>You made me smile 🎉</h1>
+
+    <p>
+      This… this is what I imagine when I think about happiness.
+    </p>
+
+    <img src="moli.jpg" alt="Us ❤️" class="fade-in-photo" style="
+      max-width:300px;
+      border-radius:22px;
+      border:6px solid white;
+      box-shadow:0 0 40px rgba(255,77,109,0.45);
+    ">
+
+    <div class="caption">
+      YOU. ME. MILO.  
+      Our favorite little family 🐾❤️
+    </div>
+
+    <p style="margin-top:18px;">
+      I’m really glad it’s you.  
+      Always.
+    </p>
+
+    <p><b>I love you ❤️</b></p>
+  </div>
+</div>
+
+<script>
+let page=0;
+const pages=document.querySelectorAll(".section");
+
+function next(){
+  pages[page].classList.remove("active");
+  page++;
+  pages[page].classList.add("active");
+}
+
+function yes(){
+  next();
+  confetti({particleCount:320,spread:170,origin:{y:.6}});
+}
+
+function moveNo(btn){
+  btn.style.position="absolute";
+  btn.style.left=Math.random()*80+"vw";
+  btn.style.top=Math.random()*80+"vh";
+}
+
+document.addEventListener("click",e=>{
+  if(e.target.id==="noBtn") moveNo(e.target);
+});
+document.addEventListener("touchstart",e=>{
+  if(e.target.id==="noBtn") moveNo(e.target);
+});
+</script>
+
+</body>
+</html>
